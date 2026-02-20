@@ -145,7 +145,7 @@ export default function DashboardPage() {
                 Coherent Dashboard
               </h1>
               <h2 className="text-sm text-black">
-                {dashboardName || 'India Buyer Database'}
+                {dashboardName || 'Molecule Partnership Intelligence Database'}
               </h2>
             </div>
           </div>
@@ -170,10 +170,10 @@ export default function DashboardPage() {
               <div className="border-b border-gray-200">
                 <div className="flex items-center">
                   <nav className="flex items-center -mb-px">
-                    {/* Customer Intelligence Tab */}
+                    {/* Partner Identification Tab */}
                     <button className="px-4 py-3 text-sm font-medium border-b-2 border-blue-500 text-blue-600 flex items-center gap-2 ml-4">
                       <User className="h-4 w-4" />
-                      Customer Intelligence
+                      Partner Identification &amp; Tie-Up Shortlisting
                     </button>
                   </nav>
                 </div>
